@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+/build/
+out/
+
+# Minecraft dev runs (saves, configs, logs, crash reports)
+/run/
+/run-data/
+/logs/
+
+# Local Maven publishing target (see build.gradle)
+/repo/
+
+# Data generator caches (excluded from resources in build.gradle)
+.cache/
+
+# Python helper scripts
+__pycache__/
+*.py[cod]
+
+# IntelliJ IDEA
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
